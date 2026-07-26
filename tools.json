@@ -1,0 +1,119 @@
+{
+  "meta": {
+    "title": "AI Tools Directory",
+    "source": "GenAI Circle community (WhatsApp), curated",
+    "updated": "2026-07",
+    "legend": {
+      "consensus": "strong community consensus pick",
+      "caution": "caveat or risk flagged by community"
+    }
+  },
+  "categories": [
+    {
+      "name": "MCP Servers",
+      "tools": [
+        { "name": "Firecrawl", "desc": "Converts web pages to clean markdown; web scraping.", "url": "https://firecrawl.dev" },
+        { "name": "Jina Reader", "desc": "Web content extraction, complements Firecrawl." },
+        { "name": "Apify MCP", "desc": "Web scraping + LinkedIn data (~$0.80 per 1,000 leads).", "url": "https://apify.com" },
+        { "name": "n8n MCP", "desc": "Create and manage n8n workflows from Claude directly.", "url": "https://github.com/czlonkowski/n8n-mcp" },
+        { "name": "Notion MCP (Official)", "desc": "Push documents with proper formatting." },
+        { "name": "Zapier MCP", "desc": "30,000+ actions across 8,000+ apps." },
+        { "name": "gogcli", "desc": "Gmail, Calendar, Drive; community top pick.", "consensus": true },
+        { "name": "MCP Cron Server", "desc": "Schedule tasks on cron jobs." },
+        { "name": "WhatsApp MCP", "desc": "Read and send WhatsApp messages." },
+        { "name": "Composio", "desc": "100+ managed MCPs with auth handling." },
+        { "name": "Smithery.ai", "desc": "MCP hosting without infrastructure." },
+        { "name": "MCPify.ai", "desc": "Generate MCP from plain English." },
+        { "name": "Glippy MCP", "desc": "Real browsers for bot-blocked sites." },
+        { "name": "Context7", "desc": "Live library docs inside Claude Code." },
+        { "name": "exa.ai", "desc": "Web grounding for agents." }
+      ]
+    },
+    {
+      "name": "Coding & Development",
+      "tools": [
+        { "name": "Claude Code", "desc": "Agentic coding; community consensus top pick.", "consensus": true },
+        { "name": "Lovable", "desc": "UI generation, then export to Claude Code." },
+        { "name": "Bun", "desc": "Preferred over Node.js.", "url": "https://bun.sh" },
+        { "name": "Ruler", "desc": "Apply coding rules across Claude Code, Cursor, Windsurf." },
+        { "name": "Ralph Plugin", "desc": "Auto-retry failed tasks in Claude Code." },
+        { "name": "Markitdown", "desc": "Files to markdown for agents.", "url": "https://github.com/microsoft/markitdown" },
+        { "name": "codex-first skill", "desc": "Plan with Claude, build with Codex.", "url": "https://github.com/steipete/agent-scripts" }
+      ]
+    },
+    {
+      "name": "Claude Code Ecosystem",
+      "tools": [
+        { "name": "Everything Claude Code (ECC)", "desc": "156 skills, 38 agents, 6 harnesses, hooks. Hackathon winner.", "url": "https://github.com/affaan-m/everything-claude-code", "consensus": true },
+        { "name": "claude-md patch", "desc": "Fixes known CC failure modes (silent compaction, 2000-line read cap).", "url": "https://github.com/iamfakeguru/claude-md", "consensus": true },
+        { "name": "mental-models-os", "desc": "15 mental-model chains baked into CC reasoning.", "url": "https://github.com/darnoux/mental-models-os", "consensus": true },
+        { "name": "awesome-design-md", "desc": "55 real DESIGN.md files (Stripe, Vercel, Linear, Apple).", "url": "https://github.com/VoltAgent/awesome-design-md" },
+        { "name": "Caveman", "desc": "Prompt compression, ~65% token reduction.", "url": "https://github.com/JuliusBrussee/caveman" },
+        { "name": "QMD", "desc": "Local doc search with YAML frontmatter; beats vector DBs for most cases.", "url": "https://github.com/tobi/qmd", "consensus": true }
+      ]
+    },
+    {
+      "name": "Design & UI",
+      "tools": [
+        { "name": "Claude Design", "desc": "UX prototyping, Figma import, export to CC. Branded design in 2 prompts.", "url": "https://claude.ai/design", "consensus": true },
+        { "name": "Canva", "desc": "Claude Design integration for slides; top slide tool per members." },
+        { "name": "Google Stitch", "desc": "UI component gen with Figma export.", "url": "https://github.com/google-labs-code/stitch-skills" },
+        { "name": "MagicUI Pro", "desc": "3D/animated UI.", "url": "https://pro.magicui.design" },
+        { "name": "Remotion skills", "desc": "Animation in Claude Code.", "url": "https://github.com/remotion-dev/skills" }
+      ]
+    },
+    {
+      "name": "Voice & Transcription",
+      "tools": [
+        { "name": "local-whisper", "desc": "Free, local, fast voice-to-text, meeting mode.", "url": "https://github.com/luisalima/local-whisper", "consensus": true },
+        { "name": "Krisp.ai", "desc": "Bot-free transcription, speaker ID, MCP export. Good for client calls.", "url": "https://krisp.ai", "consensus": true },
+        { "name": "Weeve", "desc": "Local-first meeting notes, GDPR-safe Granola alternative.", "url": "https://getweeve.io" },
+        { "name": "Granola", "desc": "Not SOC2/HIPAA/GDPR compliant; avoid for client/enterprise calls.", "caution": true },
+        { "name": "Wispr Flow", "desc": "Voice dictation with AI cleanup, 3-4x writing speed." },
+        { "name": "OpenGranola", "desc": "Open-source Granola alternative.", "url": "https://github.com/yazinsai/OpenGranola" }
+      ]
+    },
+    {
+      "name": "Marketing / Sales / SEO",
+      "tools": [
+        { "name": "Attio", "desc": "AI-native CRM, HubSpot migrations.", "consensus": true },
+        { "name": "Unipile", "desc": "LinkedIn API, TOS-compliant; unified messaging." },
+        { "name": "Heyreach", "desc": "Branching outreach campaigns." },
+        { "name": "Resend", "desc": "Email infra, MCP + CLI.", "consensus": true },
+        { "name": "Data4SEO", "desc": "Best-value SEO MCP; Backlinks + LLM Mentions API." },
+        { "name": "Beehiiv", "desc": "Newsletter + Claude MCP." },
+        { "name": "Instantly / Smartlead", "desc": "Cold email." }
+      ]
+    },
+    {
+      "name": "Infrastructure & Deploy",
+      "tools": [
+        { "name": "Hetzner VPS", "desc": "€5/month, run Claude Code 24/7." },
+        { "name": "tmux + VPS", "desc": "Persistent Claude Code sessions ($5-12/month)." },
+        { "name": "Railway", "desc": "One-click n8n / full-stack deployment.", "url": "https://railway.app" },
+        { "name": "Cloudflare Workers", "desc": "Deploy MCPs to serverless edge." },
+        { "name": "Netlify / Vercel", "desc": "Static + full-stack hosting." },
+        { "name": "Astro + Sanity", "desc": "Web/CMS stack, WYSIWYG from CC." }
+      ]
+    },
+    {
+      "name": "Research & Productivity",
+      "tools": [
+        { "name": "Genspark", "desc": "Multi-agent research + slide generation; top pick.", "consensus": true },
+        { "name": "Raycast", "desc": "macOS command centre for fast context-switching." },
+        { "name": "Perplexity Pro", "desc": "AI research; free via Revolut Metal or PayPal." },
+        { "name": "NotebookLM", "desc": "Drop PDFs nightly, wake to summaries/podcast." },
+        { "name": "Defuddle", "desc": "Local markdown + YouTube-transcript extraction.", "url": "https://defuddle.md" }
+      ]
+    },
+    {
+      "name": "Security",
+      "tools": [
+        { "name": "Cisco skill-scanner", "desc": "Scan CC skills/MCPs for threats before install.", "url": "https://github.com/cisco-ai-defense/skill-scanner" },
+        { "name": "MCP Safety Scanner", "desc": "Scan before installing community MCPs." },
+        { "name": "Package age hook", "desc": "Blocks npm packages under 7 days old.", "url": "https://gist.github.com/rickdronkers/05873dfb429690fcbba2009b475a482c" },
+        { "name": "VirusTotal", "desc": "Quick URL/repo safety check." }
+      ]
+    }
+  ]
+}
