@@ -16,6 +16,7 @@
         { "name": "Jina Reader", "desc": "Web content extraction, complements Firecrawl." },
         { "name": "Apify MCP", "desc": "Web scraping + LinkedIn data (~$0.80 per 1,000 leads).", "url": "https://apify.com" },
         { "name": "n8n MCP", "desc": "Create and manage n8n workflows from Claude directly.", "url": "https://github.com/czlonkowski/n8n-mcp" },
+        { "name": "Agent QA", "desc": "CLI and MCP application-QA harness for natural-language web/mobile tests; FSL source-available (not OSI open source), with each release converting to Apache-2.0 after two years. Model, browser, or device providers may charge.", "url": "https://github.com/vostride/agent-qa" },
         { "name": "Notion MCP (Official)", "desc": "Push documents with proper formatting." },
         { "name": "Zapier MCP", "desc": "30,000+ actions across 8,000+ apps." },
         { "name": "gogcli", "desc": "Gmail, Calendar, Drive; community top pick.", "consensus": true },
